@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>MediNova Health Market</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>MediNova Health Market</h1>
+
+<input type="text" id="search" placeholder="Search medicines...">
+
+<div class="cart">
+🛒 Cart: <span id="cart-count">0</span>
+</div>
+
+</header>
+
+<section class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1580281657527-47b09a8f0c4d">
+<h3>Multivitamin Tablets</h3>
+<p>Boost immunity and energy</p>
+<p>₹320</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1584362917165-526a968579e8">
+<h3>Allergy Relief Tablets</h3>
+<p>Controls sneezing and itching</p>
+<p>₹190</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1585435557343-3b092031a831">
+<h3>Pain & Fever Relief</h3>
+<p>Fast acting fever relief</p>
+<p>₹120</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1582719478171-2a8d1db8a37e">
+<h3>Digital Thermometer</h3>
+<p>Quick temperature measurement</p>
+<p>₹420</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+</section>
+
+<!-- CHATBOT -->
+
+<div class="chatbot">
+
+<button onclick="toggleChat()">💬</button>
+
+<div id="chatbox">
+
+<div id="messages"></div>
+
+<input type="text" id="userInput" placeholder="Ask health question">
+
+<button onclick="sendMessage()">Send</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="chatbot.js"></script>
+
+</body>
+</html>
